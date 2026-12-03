@@ -2,15 +2,20 @@
 
 # PROBEFORGE
 
-### AI SECURITY COPILOT
+<h3 align="center">AI SECURITY COPILOT</h3>
 
-\<p align="center">   \<strong>Investigate. Test. Validate. Document.\</strong> \</p>
+<p align="center">
+  <strong>Investigate. Test. Validate. Document.</strong>
+</p>
 
-\<p align="center">   An AI-powered security workstation for authorized security testing, Red Team investigations and CTF challenges. \</p>
+<p align="center">
+  An AI-powered security workstation for authorized security testing,
+  Red Team investigations and CTF challenges.
+</p>
 
-\<p align="center">
-&#x20; \<strong>PROJECT STATUS: EARLY DEVELOPMENT\</strong>
-\</p>
+<p align="center">
+  <strong>PROJECT STATUS: EARLY DEVELOPMENT</strong>
+</p>
 
 ---
 
