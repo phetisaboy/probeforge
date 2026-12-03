@@ -229,4 +229,12 @@ License to be determined.
 
 ---
 
-\<p align="center">   \<strong>PROBEFORGE\</strong>\<br/>   AI SECURITY COPILOT   \<br/>\<br/>   \<em>Investigate. Test. Validate. Document.\</em> \</p>
+<div align="center">
+
+  **PROBEFORGE**
+
+  AI SECURITY COPILOT
+
+  *Investigate. Test. Validate. Document.*
+
+</div>
